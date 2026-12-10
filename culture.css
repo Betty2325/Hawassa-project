@@ -1,0 +1,1401 @@
+/* =====================================
+   CULTURE PAGE - GENERAL
+===================================== */
+
+.culture-hero,
+.culture-introduction,
+.culture-clothing,
+.culture-food,
+.culture-wedding,
+.culture-music,
+.culture-coffee,
+.culture-values,
+.culture-houses,
+.culture-institutions,
+.culture-knowledge,
+.culture-closing {
+    width: 100%;
+}
+
+.culture-kicker {
+    color: #087E8B;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.culture-hero {
+    min-height: 700px;
+    height: 90vh;
+    max-height: 850px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    color: white;
+    background: #10232F;
+}
+
+.culture-hero-bg {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(90deg, rgba(5, 25, 36, 0.93), rgba(5, 25, 36, 0.35)),
+        linear-gradient(0deg, rgba(5, 25, 36, 0.65), transparent 70%),
+        url("culture.png") center / cover no-repeat;
+    transform: scale(1.02);
+}
+
+.culture-hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 80px 10%;
+    max-width: 850px;
+}
+
+.culture-eyebrow {
+    color: #80D5D2;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.culture-hero h1 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(60px, 8vw, 105px);
+    font-weight: 500;
+    line-height: 1.08;
+    margin: 25px 0;
+}
+
+.culture-hero h1 em {
+    color: #80D5D2;
+    font-weight: 400;
+}
+
+.culture-hero-content > p {
+    max-width: 520px;
+    color: #d5e2e4;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+.culture-hero-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 25px;
+    padding: 16px 22px;
+    border: 1px solid rgba(128, 213, 210, 0.7);
+    color: white;
+    text-decoration: none;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.culture-hero-link span {
+    color: #80D5D2;
+    font-size: 20px;
+}
+
+.culture-hero-link:hover {
+    background: #087E8B;
+}
+
+.culture-hero-bottom {
+    position: absolute;
+    bottom: 30px;
+    left: 10%;
+    right: 10%;
+    display: flex;
+    justify-content: space-between;
+    color: #d1e0e1;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+
+/* =====================================
+   INTRODUCTION
+===================================== */
+
+.culture-introduction {
+    background: #F3F8F6;
+    padding: 120px 10%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 100px;
+}
+
+.culture-section-number {
+    display: block;
+    color: #087E8B;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 60px;
+}
+
+.culture-intro-left h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(48px, 6vw, 75px);
+    font-weight: 500;
+    line-height: 1.15;
+    color: #10232F;
+    margin-top: 25px;
+}
+
+.culture-intro-left h2 em {
+    color: #087E8B;
+}
+
+.culture-intro-right {
+    padding-top: 120px;
+}
+
+.culture-intro-right p {
+    color: #56686d;
+    font-size: 15px;
+    line-height: 2;
+    margin-bottom: 24px;
+}
+
+
+/* =====================================
+   TRADITIONAL CLOTHING
+===================================== */
+
+.culture-clothing {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    background: #B8DCD5;
+}
+
+.culture-image-panel {
+    min-height: 650px;
+    position: relative;
+    overflow: hidden;
+}
+
+.culture-image-panel img {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    object-fit: cover;
+}
+
+.culture-image-label {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    padding: 20px 28px;
+    background: #073B4C;
+    color: white;
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+.culture-text-panel {
+    padding: 90px 12%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.culture-text-panel h2,
+.wedding-content h2,
+.coffee-content h2,
+.houses-content h2,
+.knowledge-content h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(45px, 5vw, 68px);
+    line-height: 1.15;
+    font-weight: 500;
+    color: #10232F;
+    margin: 25px 0;
+}
+
+.culture-text-panel h2 em,
+.wedding-content h2 em,
+.coffee-content h2 em,
+.houses-content h2 em,
+.knowledge-content h2 em {
+    color: #087E8B;
+}
+
+.culture-text-panel > p,
+.wedding-content > p,
+.coffee-content > p,
+.houses-content > p,
+.knowledge-content > p {
+    color: #465e62;
+    font-size: 14px;
+    line-height: 1.95;
+    margin-bottom: 18px;
+}
+
+.culture-highlight {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border-top: 1px solid rgba(7, 59, 76, 0.2);
+    padding-top: 22px;
+    margin-top: 15px;
+}
+
+.culture-highlight span {
+    font-family: "Playfair Display", serif;
+    font-size: 32px;
+    color: #087E8B;
+}
+
+.culture-highlight p {
+    color: #10232F;
+    font-size: 12px;
+}
+
+
+/* =====================================
+   TRADITIONAL FOOD
+===================================== */
+
+.culture-food {
+    background: #F3F8F6;
+    padding: 120px 10%;
+}
+
+.culture-food-heading {
+    max-width: 650px;
+    margin-bottom: 60px;
+}
+
+/* SECTION LABEL */
+
+.section-label {
+    color: #087E8B;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+
+/* MAIN HEADING */
+
+.culture-food-heading h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(45px, 5vw, 68px);
+    font-weight: 500;
+    line-height: 1.2;
+    color: #10232F;
+    margin: 22px 0;
+}
+
+.culture-food-heading h2 em {
+    color: #087E8B;
+}
+
+
+/* DESCRIPTION */
+
+.culture-food-heading p {
+    max-width: 520px;
+    color: #627278;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+
+/* FOOD GRID */
+
+.culture-food-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 1fr;
+    gap: 25px;
+}
+
+
+/* FEATURE IMAGE */
+
+.food-feature {
+    grid-row: span 2;
+    min-height: 530px;
+    position: relative;
+    overflow: hidden;
+}
+
+.food-feature img {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    inset: 0;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.food-feature:hover img {
+    transform: scale(1.05);
+}
+
+
+/* IMAGE OVERLAY */
+
+.food-feature::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        transparent 25%,
+        rgba(5, 25, 36, 0.95)
+    );
+}
+
+
+/* FEATURE CONTENT */
+
+.food-feature-content {
+    position: absolute;
+    z-index: 1;
+    bottom: 0;
+    padding: 35px;
+    color: white;
+}
+
+.food-feature-content span {
+    color: #80D5D2;
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+.food-feature-content h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 32px;
+    font-weight: 500;
+    margin: 12px 0;
+}
+
+.food-feature-content p {
+    color: #D4E2E3;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* FOOD DETAILS */
+
+.food-detail {
+    padding: 30px;
+    border-top: 1px solid #B9D0CC;
+    transition: transform 0.3s ease;
+}
+
+.food-detail:hover {
+    transform: translateY(-5px);
+}
+
+
+/* NUMBER */
+
+.food-detail-number {
+    font-family: "Playfair Display", serif;
+    color: #087E8B;
+    font-size: 27px;
+}
+
+
+/* FOOD TITLE */
+
+.food-detail h3 {
+    font-family: "Playfair Display", serif;
+    color: #10232F;
+    font-size: 24px;
+    font-weight: 500;
+    margin: 15px 0;
+}
+
+
+/* FOOD DESCRIPTION */
+
+.food-detail p {
+    color: #627278;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1000px) {
+
+    .culture-food {
+        padding: 90px 6%;
+    }
+
+    .culture-food-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .food-feature {
+        grid-column: span 2;
+        grid-row: span 1;
+        min-height: 450px;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .culture-food {
+        padding: 75px 6%;
+    }
+
+    .culture-food-heading {
+        margin-bottom: 40px;
+    }
+
+    .culture-food-heading h2 {
+        font-size: 43px;
+    }
+
+    .culture-food-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .food-feature {
+        grid-column: span 1;
+        min-height: 420px;
+    }
+
+    .food-feature-content {
+        padding: 25px;
+    }
+
+    .food-detail {
+        padding: 25px 10px;
+    }
+
+}
+
+
+/* =====================================
+   TRADITIONAL WEDDING
+===================================== */
+
+.culture-wedding {
+    background: #B8DCD5;
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+}
+
+.wedding-content {
+    padding: 100px 12%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.wedding-image {
+    min-height: 650px;
+    position: relative;
+    overflow: hidden;
+}
+
+.wedding-image img {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    object-fit: cover;
+}
+
+.wedding-image span {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    background: #073B4C;
+    color: white;
+    padding: 20px 28px;
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+
+/* =====================================
+   MUSIC AND DANCE
+===================================== */
+
+.culture-music {
+    background: #10232F;
+    color: white;
+    padding: 120px 10%;
+}
+
+.music-heading {
+    max-width: 650px;
+    margin-bottom: 60px;
+}
+
+.music-heading h2 {
+    color: white;
+}
+
+.music-heading > p:last-child {
+    color: #b8c9ce;
+}
+
+.music-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 25px;
+}
+
+.music-card {
+    min-height: 500px;
+    position: relative;
+    overflow: hidden;
+}
+
+.music-card img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.6s;
+}
+
+.music-card:hover img {
+    transform: scale(1.05);
+}
+
+.music-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent 25%, rgba(5, 25, 36, 0.94));
+}
+
+.music-card-content {
+    position: absolute;
+    z-index: 1;
+    bottom: 0;
+    padding: 35px;
+}
+
+.music-card-content span {
+    color: #80D5D2;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.music-card-content h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 30px;
+    font-weight: 500;
+    margin: 15px 0;
+}
+
+.music-card-content p {
+    color: #d2e0e2;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.music-bottom-note {
+    border-top: 1px solid rgba(184, 220, 213, 0.2);
+    padding-top: 25px;
+    margin-top: 45px;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.music-bottom-note span {
+    color: #80D5D2;
+    font-size: 10px;
+    letter-spacing: 3px;
+    white-space: nowrap;
+}
+
+.music-bottom-note p {
+    max-width: 500px;
+    color: #b8c9ce;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* =====================================
+   COFFEE CEREMONY
+===================================== */
+
+.culture-coffee {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #F3F8F6;
+}
+
+.coffee-image {
+    min-height: 680px;
+    overflow: hidden;
+}
+
+.coffee-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.coffee-content {
+    padding: 90px 12%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.coffee-steps {
+    margin-top: 20px;
+    border-top: 1px solid #cbdad7;
+}
+
+.coffee-step {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 18px 0;
+    border-bottom: 1px solid #cbdad7;
+}
+
+.coffee-step span {
+    color: #087E8B;
+    font-family: "Playfair Display", serif;
+    font-size: 24px;
+}
+
+.coffee-step p {
+    color: #455b60;
+    font-size: 13px;
+}
+
+
+/* =====================================
+   SOCIAL VALUES
+===================================== */
+
+.culture-values {
+    padding: 120px 10%;
+    background: #B8DCD5;
+}
+
+.values-heading {
+    max-width: 650px;
+    margin-bottom: 65px;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border-top: 1px solid rgba(7, 59, 76, 0.25);
+}
+
+.value-item {
+    padding: 35px 25px;
+    border-right: 1px solid rgba(7, 59, 76, 0.2);
+}
+
+.value-item:first-child {
+    padding-left: 0;
+}
+
+.value-item:last-child {
+    border-right: none;
+}
+
+.value-item > span {
+    color: #087E8B;
+    font-family: "Playfair Display", serif;
+    font-size: 30px;
+}
+
+.value-item h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 24px;
+    font-weight: 500;
+    color: #10232F;
+    margin: 18px 0;
+}
+
+.value-item p {
+    color: #4d6265;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+
+/* =====================================
+   TRADITIONAL HOUSES
+===================================== */
+
+.culture-houses {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    background: #F3F8F6;
+}
+
+.houses-image {
+    min-height: 600px;
+    overflow: hidden;
+}
+
+.houses-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.houses-content {
+    padding: 90px 12%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+/* =====================================
+   TRADITIONAL INSTITUTIONS
+===================================== */
+
+.culture-institutions {
+    background: #10232F;
+    color: white;
+    padding: 120px 10%;
+}
+
+.institutions-heading {
+    max-width: 650px;
+    margin-bottom: 65px;
+}
+
+.institutions-heading h2 {
+    color: white;
+}
+
+.institutions-heading > p:last-child {
+    color: #b8c9ce;
+}
+
+.institution-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.institution-card {
+    min-height: 300px;
+    padding: 35px;
+    border: 1px solid rgba(128, 213, 210, 0.2);
+    transition: 0.3s;
+}
+
+.institution-card:hover {
+    background: rgba(85, 184, 194, 0.08);
+    border-color: #55B8C2;
+    transform: translateY(-5px);
+}
+
+.institution-feature {
+    background: rgba(85, 184, 194, 0.1);
+}
+
+.institution-number {
+    color: #80D5D2;
+    font-family: "Playfair Display", serif;
+    font-size: 30px;
+}
+
+.institution-card h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 25px;
+    font-weight: 500;
+    margin: 25px 0 15px;
+}
+
+.institution-card p {
+    color: #b8c9ce;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+
+/* =====================================
+   TRADITIONAL KNOWLEDGE
+===================================== */
+
+.culture-knowledge {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    background: #B8DCD5;
+}
+
+.knowledge-content {
+    padding: 90px 12%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.knowledge-content a {
+    display: inline-flex;
+    align-items: center;
+    gap: 20px;
+    width: fit-content;
+    margin-top: 25px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #087E8B;
+    text-decoration: none;
+    color: #073B4C;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.knowledge-content a:hover {
+    gap: 28px;
+}
+
+.knowledge-content a span {
+    color: #087E8B;
+    font-size: 18px;
+}
+
+.knowledge-image {
+    min-height: 600px;
+    overflow: hidden;
+}
+
+.knowledge-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* =====================================
+   CLOSING
+===================================== */
+
+.culture-closing {
+    min-height: 550px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+    background: #073B4C;
+    color: white;
+}
+
+.culture-closing-bg {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(rgba(5, 25, 36, 0.8), rgba(5, 25, 36, 0.85)),
+        url("culture11.png") center / cover no-repeat;
+}
+
+.culture-closing-content {
+    position: relative;
+    z-index: 1;
+    padding: 80px 20px;
+}
+
+.culture-closing-content > span {
+    color: #80D5D2;
+    font-size: 10px;
+    letter-spacing: 4px;
+    font-weight: 700;
+}
+
+.culture-closing-content h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(38px, 6vw, 68px);
+    font-weight: 500;
+    line-height: 1.3;
+    margin: 30px 0;
+}
+
+.culture-closing-content h2 em {
+    color: #80D5D2;
+}
+
+.culture-closing-content a {
+    display: inline-flex;
+    gap: 20px;
+    align-items: center;
+    color: white;
+    text-decoration: none;
+    border-bottom: 1px solid #80D5D2;
+    padding-bottom: 12px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.culture-closing-content a span {
+    color: #80D5D2;
+    font-size: 18px;
+}
+
+
+/* =====================================
+   CULTURE FOOTER
+===================================== */
+
+.culture-footer {
+    background: #081C27;
+    color: #F3F8F6;
+    padding: 85px 9% 25px;
+    overflow: hidden;
+}
+
+.culture-footer-top {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 90px;
+    padding-bottom: 65px;
+}
+
+.culture-footer-brand {
+    max-width: 370px;
+}
+
+.footer-small-title {
+    color: #80D5D2;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.culture-footer-brand h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 65px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    margin: 15px 0;
+}
+
+.culture-footer-brand h2 span {
+    color: #55B8C2;
+}
+
+.culture-footer-brand > p {
+    color: #A9BEC3;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 28px;
+}
+
+.culture-footer-explore {
+    display: inline-flex;
+    align-items: center;
+    gap: 20px;
+    color: #80D5D2;
+    text-decoration: none;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #55B8C2;
+}
+
+.culture-footer-links {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding-top: 12px;
+}
+
+.culture-footer-column {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.culture-footer-column h3 {
+    color: #80D5D2;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.culture-footer-column a,
+.culture-footer-column p {
+    color: #A9BEC3;
+    text-decoration: none;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.culture-footer-column a:hover {
+    color: #80D5D2;
+}
+
+.culture-footer-column span {
+    color: #55B8C2;
+    font-size: 10px;
+    margin-top: 8px;
+}
+
+.culture-footer-social {
+    border-top: 1px solid rgba(184, 220, 213, 0.15);
+    border-bottom: 1px solid rgba(184, 220, 213, 0.15);
+    padding: 25px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.culture-footer-social > span {
+    color: #A9BEC3;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.culture-footer-social > div {
+    display: flex;
+    gap: 12px;
+}
+
+.culture-footer-social a {
+    width: 38px;
+    height: 38px;
+    border: 1px solid rgba(128, 213, 210, 0.35);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #B8DCD5;
+    text-decoration: none;
+    font-size: 10px;
+    transition: 0.3s;
+}
+
+.culture-footer-social a:hover {
+    background: #087E8B;
+    color: white;
+}
+
+.culture-footer-watermark {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(75px, 16vw, 220px);
+    font-weight: 600;
+    text-align: center;
+    line-height: 1;
+    letter-spacing: 8px;
+    color: rgba(184, 220, 213, 0.045);
+    white-space: nowrap;
+    padding: 35px 0;
+}
+
+.culture-footer-bottom {
+    border-top: 1px solid rgba(184, 220, 213, 0.15);
+    padding-top: 23px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.culture-footer-bottom p,
+.culture-footer-bottom a {
+    color: #81999F;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+.culture-footer-bottom a {
+    color: #80D5D2;
+    text-decoration: none;
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1000px) {
+
+    .culture-introduction {
+        gap: 50px;
+        padding-left: 7%;
+        padding-right: 7%;
+    }
+
+    .culture-text-panel,
+    .wedding-content,
+    .coffee-content,
+    .houses-content,
+    .knowledge-content {
+        padding-left: 8%;
+        padding-right: 8%;
+    }
+
+    .culture-food,
+    .culture-music,
+    .culture-values,
+    .culture-institutions {
+        padding-left: 7%;
+        padding-right: 7%;
+    }
+
+    .culture-footer-top {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    .culture-hero {
+        min-height: 650px;
+        height: 80vh;
+    }
+
+    .culture-hero-content {
+        padding: 70px 7%;
+    }
+
+    .culture-hero h1 {
+        font-size: 65px;
+    }
+
+    .culture-hero-bottom {
+        left: 7%;
+        right: 7%;
+        font-size: 8px;
+    }
+
+    .culture-introduction {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 85px 7%;
+    }
+
+    .culture-section-number {
+        margin-bottom: 35px;
+    }
+
+    .culture-intro-right {
+        padding-top: 0;
+    }
+
+    .culture-clothing,
+    .culture-wedding,
+    .culture-coffee,
+    .culture-houses,
+    .culture-knowledge {
+        grid-template-columns: 1fr;
+    }
+
+    .culture-image-panel {
+        min-height: 450px;
+    }
+
+    .culture-text-panel,
+    .wedding-content,
+    .coffee-content,
+    .houses-content,
+    .knowledge-content {
+        padding: 75px 7%;
+    }
+
+    .culture-food,
+    .culture-music,
+    .culture-values,
+    .culture-institutions {
+        padding: 85px 7%;
+    }
+
+    .culture-food-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .food-feature {
+        grid-column: 1 / -1;
+        grid-row: auto;
+        min-height: 450px;
+    }
+
+    .music-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .music-card {
+        min-height: 430px;
+    }
+
+    .music-bottom-note {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .values-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .value-item:nth-child(2) {
+        border-right: none;
+    }
+
+    .value-item:nth-child(3),
+    .value-item:nth-child(4) {
+        border-top: 1px solid rgba(7, 59, 76, 0.2);
+    }
+
+    .institution-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .wedding-image,
+    .coffee-image,
+    .houses-image,
+    .knowledge-image {
+        min-height: 430px;
+    }
+
+    .culture-footer {
+        padding: 65px 7% 25px;
+    }
+
+    .culture-footer-links {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 35px;
+    }
+
+    .culture-footer-social {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .culture-footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .culture-hero {
+        min-height: 580px;
+    }
+
+    .culture-hero h1 {
+        font-size: 49px;
+    }
+
+    .culture-hero-content > p {
+        font-size: 13px;
+    }
+
+    .culture-hero-bottom {
+        font-size: 7px;
+        letter-spacing: 1px;
+    }
+
+    .culture-intro-left h2,
+    .culture-food-heading h2,
+    .music-heading h2,
+    .values-heading h2,
+    .institutions-heading h2 {
+        font-size: 44px;
+    }
+
+    .culture-image-panel {
+        min-height: 330px;
+    }
+
+    .culture-text-panel h2,
+    .wedding-content h2,
+    .coffee-content h2,
+    .houses-content h2,
+    .knowledge-content h2 {
+        font-size: 46px;
+    }
+
+    .culture-food-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .food-feature {
+        min-height: 400px;
+    }
+
+    .food-detail {
+        padding: 25px 5px;
+    }
+
+    .music-card {
+        min-height: 350px;
+    }
+
+    .music-card-content {
+        padding: 25px;
+    }
+
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .value-item {
+        border-right: none;
+        border-bottom: 1px solid rgba(7, 59, 76, 0.2);
+        padding: 25px 0;
+    }
+
+    .value-item:first-child {
+        padding-top: 25px;
+    }
+
+    .value-item:nth-child(3),
+    .value-item:nth-child(4) {
+        border-top: none;
+    }
+
+    .wedding-image,
+    .coffee-image,
+    .houses-image,
+    .knowledge-image {
+        min-height: 320px;
+    }
+
+    .culture-closing-content h2 {
+        font-size: 37px;
+    }
+
+    .culture-footer-brand h2 {
+        font-size: 52px;
+    }
+
+    .culture-footer-links {
+        gap: 25px 15px;
+    }
+
+    .culture-footer-watermark {
+        font-size: 75px;
+        letter-spacing: 2px;
+    }
+
+}

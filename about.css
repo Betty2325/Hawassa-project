@@ -1,0 +1,920 @@
+/* =========================================
+   ABOUT PAGE - GENERAL
+========================================= */
+
+body {
+    overflow-x: hidden;
+}
+
+.about-hero,
+.about-introduction,
+.city-overview,
+.about-location,
+.people-section,
+.city-experience,
+.about-closing {
+    width: 100%;
+}
+
+
+/* =========================================
+   ABOUT HERO
+========================================= */
+
+.about-hero {
+    min-height: 88vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 150px 8% 100px;
+    overflow: hidden;
+    background: #073B4C;
+}
+
+.about-hero-image {
+    position: absolute;
+    inset: 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(7, 35, 45, 0.90),
+            rgba(7, 59, 76, 0.55),
+            rgba(7, 59, 76, 0.15)
+        ),
+        url("sumeda 2.png") center/cover no-repeat;
+
+    transform: scale(1.02);
+}
+
+.about-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 780px;
+}
+
+.about-eyebrow {
+    color: #80D5D2;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.about-hero-content h1 {
+    font-family: "Playfair Display", serif;
+    color: #FFFFFF;
+    font-size: clamp(55px, 9vw, 110px);
+    line-height: 1.05;
+    margin-bottom: 25px;
+}
+
+.about-hero-content h1 span {
+    color: #80D5D2;
+    font-style: italic;
+}
+
+.about-hero-content > p:not(.about-eyebrow) {
+    max-width: 570px;
+    color: #E1EEEB;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+.about-button {
+    display: inline-block;
+    padding: 15px 30px;
+    background: #55B8C2;
+    color: #10232F;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    transition: 0.3s ease;
+}
+
+.about-button:hover {
+    background: #B8DCD5;
+    transform: translateY(-4px);
+}
+
+.about-hero-bottom {
+    position: absolute;
+    bottom: 35px;
+    left: 8%;
+    right: 8%;
+    z-index: 2;
+
+    display: flex;
+    justify-content: space-between;
+
+    color: #D1E7E3;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+
+/* =========================================
+   INTRODUCTION
+========================================= */
+
+.about-introduction {
+    padding: 120px 8%;
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: center;
+    gap: 85px;
+}
+
+.section-label {
+    color: #087E8B;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 22px;
+}
+
+.introduction-text h2,
+.location-content h2,
+.experience-heading h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(35px, 4.5vw, 58px);
+    line-height: 1.2;
+    color: #10232F;
+    margin-bottom: 28px;
+}
+
+.introduction-text h2 span,
+.location-content h2 span,
+.experience-heading h2 span {
+    color: #087E8B;
+}
+
+.introduction-text > p:not(.section-label),
+.location-content > p:not(.section-label) {
+    color: #465762;
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 18px;
+}
+
+.about-text-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: #087E8B;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-decoration: none;
+    border-bottom: 1px solid #55B8C2;
+    padding-bottom: 8px;
+    transition: 0.3s ease;
+}
+
+.about-text-link:hover {
+    color: #073B4C;
+    letter-spacing: 3px;
+}
+
+.introduction-visual {
+    position: relative;
+}
+
+.introduction-visual img {
+    display: block;
+    width: 100%;
+    height: 520px;
+    object-fit: cover;
+}
+
+.visual-caption {
+    position: absolute;
+    left: -35px;
+    bottom: -25px;
+    padding: 25px 35px;
+    background: #073B4C;
+    color: #FFFFFF;
+}
+
+.visual-caption span {
+    display: block;
+    color: #80D5D2;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.visual-caption h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 25px;
+    font-weight: 500;
+}
+
+
+/* =========================================
+   CITY OVERVIEW
+========================================= */
+
+.city-overview {
+    padding: 110px 8%;
+    background: #F3F8F6;
+}
+
+.overview-heading {
+    margin-bottom: 55px;
+}
+
+.overview-heading h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(36px, 5vw, 60px);
+    line-height: 1.2;
+    color: #10232F;
+}
+
+.overview-heading h2 span {
+    color: #087E8B;
+}
+
+.overview-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    grid-template-rows: 250px 250px;
+    gap: 22px;
+}
+
+.overview-item {
+    position: relative;
+    overflow: hidden;
+    background: #073B4C;
+}
+
+.overview-large {
+    grid-row: span 2;
+}
+
+.overview-item img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.7s ease;
+}
+
+.overview-item:hover img {
+    transform: scale(1.08);
+}
+
+.overview-item::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        transparent 20%,
+        rgba(7, 35, 45, 0.90)
+    );
+}
+
+.overview-overlay {
+    position: absolute;
+    z-index: 2;
+    bottom: 28px;
+    left: 30px;
+    right: 25px;
+    color: #FFFFFF;
+}
+
+.overview-overlay span {
+    color: #80D5D2;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.overview-overlay h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 29px;
+    margin: 8px 0;
+}
+
+.overview-overlay p {
+    color: #DCEAE7;
+    font-size: 12px;
+    line-height: 1.8;
+    max-width: 400px;
+}
+
+
+/* =========================================
+   LOCATION AND GEOGRAPHY
+========================================= */
+
+.about-location {
+    padding: 120px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 85px;
+}
+
+.location-image img {
+    width: 100%;
+    height: 490px;
+    display: block;
+    object-fit: cover;
+}
+
+.location-content h2 {
+    margin-bottom: 25px;
+}
+
+.location-facts {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+    margin-top: 35px;
+}
+
+.location-facts > div {
+    border-left: 3px solid #55B8C2;
+    padding-left: 15px;
+}
+
+.location-facts span {
+    display: block;
+    color: #087E8B;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.location-facts h3 {
+    color: #10232F;
+    font-family: "Playfair Display", serif;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+
+/* =========================================
+   PEOPLE AND CULTURE
+========================================= */
+
+.people-section {
+    min-height: 600px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 100px 8%;
+    background: #073B4C;
+    overflow: hidden;
+}
+
+.people-background {
+    position: absolute;
+    inset: 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(7, 35, 45, 0.95),
+            rgba(7, 59, 76, 0.72),
+            rgba(7, 59, 76, 0.25)
+        ),
+        url("culture10.png") center/cover no-repeat;
+}
+
+.people-content {
+    position: relative;
+    z-index: 2;
+    max-width: 650px;
+}
+
+.people-content .section-label {
+    color: #80D5D2;
+}
+
+.people-content h2 {
+    color: #FFFFFF;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.people-content h2 span {
+    color: #80D5D2;
+    font-style: italic;
+}
+
+.people-content > p:not(.section-label) {
+    color: #E1EEEB;
+    font-size: 14px;
+    line-height: 2;
+    max-width: 550px;
+    margin-bottom: 30px;
+}
+
+
+/* =========================================
+   CITY EXPERIENCE
+========================================= */
+
+.city-experience {
+    padding: 120px 8%;
+}
+
+.experience-heading {
+    max-width: 750px;
+    margin-bottom: 60px;
+}
+
+.experience-list {
+    border-top: 1px solid #B8DCD5;
+}
+
+.experience-row {
+    display: grid;
+    grid-template-columns: 70px 1.2fr 1fr 40px;
+    align-items: center;
+    gap: 25px;
+
+    padding: 32px 10px;
+    border-bottom: 1px solid #B8DCD5;
+    transition: 0.3s ease;
+}
+
+.experience-row:hover {
+    background: rgba(85, 184, 194, 0.08);
+    padding-left: 25px;
+}
+
+.experience-row > span {
+    color: #087E8B;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.experience-row h3 {
+    font-family: "Playfair Display", serif;
+    color: #10232F;
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.experience-row p {
+    color: #596B74;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.experience-row a {
+    color: #087E8B;
+    font-size: 23px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.experience-row a:hover {
+    transform: translate(4px, -4px);
+}
+
+
+/* =========================================
+   CLOSING SECTION
+========================================= */
+
+.about-closing {
+    min-height: 480px;
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 100px 8%;
+    text-align: center;
+
+    background:
+        linear-gradient(
+            rgba(7, 35, 45, 0.82),
+            rgba(7, 59, 76, 0.82)
+        ),
+        url("Hotel.png") center/cover no-repeat;
+}
+
+.closing-content {
+    max-width: 800px;
+}
+
+.closing-content .section-label {
+    color: #80D5D2;
+}
+
+.closing-content h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(38px, 6vw, 68px);
+    line-height: 1.2;
+    color: #FFFFFF;
+    margin-bottom: 35px;
+}
+
+.closing-content h2 span {
+    color: #80D5D2;
+    font-style: italic;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN - TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .about-introduction,
+    .about-location {
+        gap: 45px;
+    }
+
+    .experience-row {
+        grid-template-columns: 50px 1fr 1fr 30px;
+        gap: 15px;
+    }
+
+    .experience-row h3 {
+        font-size: 19px;
+    }
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN - MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .about-hero {
+        min-height: 75vh;
+        padding: 130px 6% 90px;
+    }
+
+    .about-hero-bottom {
+        left: 6%;
+        right: 6%;
+        font-size: 8px;
+    }
+
+    .about-introduction,
+    .about-location {
+        grid-template-columns: 1fr;
+        padding: 85px 6%;
+    }
+
+    .introduction-visual img {
+        height: 400px;
+    }
+
+    .visual-caption {
+        left: 15px;
+        bottom: -20px;
+    }
+
+    .city-overview {
+        padding: 85px 6%;
+    }
+
+    .overview-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 380px 230px;
+    }
+
+    .overview-large {
+        grid-column: span 2;
+        grid-row: auto;
+    }
+
+    .overview-small {
+        min-height: 230px;
+    }
+
+    .overview-overlay {
+        left: 18px;
+        bottom: 20px;
+    }
+
+    .overview-overlay h3 {
+        font-size: 23px;
+    }
+
+    .about-location {
+        gap: 45px;
+    }
+
+    .location-image img {
+        height: 380px;
+    }
+
+    .people-section {
+        min-height: 550px;
+        padding: 85px 6%;
+    }
+
+    .city-experience {
+        padding: 85px 6%;
+    }
+
+    .experience-row {
+        grid-template-columns: 40px 1fr 30px;
+        gap: 15px;
+    }
+
+    .experience-row p {
+        grid-column: 2;
+    }
+
+    .experience-row a {
+        grid-column: 3;
+        grid-row: 1 / span 2;
+    }
+
+    .about-closing {
+        min-height: 420px;
+        padding: 80px 6%;
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN - SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+    .about-hero {
+        min-height: 65vh;
+    }
+
+    .about-eyebrow {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .about-hero-content > p:not(.about-eyebrow) {
+        font-size: 13px;
+    }
+
+    .about-hero-bottom {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .introduction-visual img {
+        height: 300px;
+    }
+
+    .visual-caption {
+        padding: 18px 22px;
+    }
+
+    .visual-caption h3 {
+        font-size: 21px;
+    }
+
+    .overview-grid {
+        grid-template-columns: 1fr;
+        grid-template-rows: 320px 230px 230px;
+    }
+
+    .overview-large {
+        grid-column: auto;
+    }
+
+    .location-image img {
+        height: 300px;
+    }
+
+    .location-facts {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+
+    .experience-row {
+        grid-template-columns: 30px 1fr 25px;
+        gap: 10px;
+        padding: 25px 5px;
+    }
+
+    .experience-row h3 {
+        font-size: 17px;
+    }
+
+    .experience-row p {
+        font-size: 11px;
+    }
+
+    .closing-content h2 {
+        font-size: 37px;
+    }
+
+}
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer {
+    background: #10232F;
+    color: #FFFFFF;
+    padding: 85px 8% 25px;
+    overflow: hidden;
+}
+
+.footer-main {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 80px;
+    padding-bottom: 65px;
+}
+
+.footer-label {
+    color: #80D5D2;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.footer-brand h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 58px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.footer-brand h2 span {
+    color: #55B8C2;
+}
+
+.footer-description {
+    max-width: 390px;
+    color: #B8D0D0;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 28px;
+}
+
+.footer-discover {
+    display: inline-flex;
+    gap: 15px;
+    align-items: center;
+    color: #80D5D2;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #55B8C2;
+    transition: 0.3s ease;
+}
+
+.footer-discover:hover {
+    color: #FFFFFF;
+    gap: 22px;
+}
+
+.footer-information {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.footer-column h3 {
+    color: #80D5D2;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.footer-column a,
+.footer-column p {
+    display: block;
+    color: #B8D0D0;
+    font-size: 12px;
+    line-height: 2.5;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.footer-column a:hover {
+    color: #80D5D2;
+    padding-left: 5px;
+}
+
+
+/* SOCIAL */
+
+.footer-social {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 0;
+    border-top: 1px solid rgba(184, 220, 213, 0.2);
+    border-bottom: 1px solid rgba(184, 220, 213, 0.2);
+}
+
+.footer-social > span {
+    color: #80D5D2;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.social-links {
+    display: flex;
+    gap: 12px;
+}
+
+.social-links a {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgba(184, 220, 213, 0.4);
+    border-radius: 50%;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 10px;
+    transition: 0.3s ease;
+}
+
+.social-links a:hover {
+    background: #55B8C2;
+    color: #10232F;
+    border-color: #55B8C2;
+}
+
+
+/* WATERMARK */
+
+.footer-watermark {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(75px, 17vw, 220px);
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: 8px;
+    line-height: 1.2;
+    color: rgba(184, 220, 213, 0.07);
+    white-space: nowrap;
+    overflow: hidden;
+    margin: 20px 0;
+}
+
+
+/* COPYRIGHT */
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding-top: 25px;
+    border-top: 1px solid rgba(184, 220, 213, 0.2);
+}
+
+.footer-bottom p,
+.footer-bottom a {
+    color: #AFC5C5;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.footer-bottom a {
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.footer-bottom a:hover {
+    color: #80D5D2;
+}
+
+
+/* TABLET */
+
+
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .footer {
+        padding: 65px 6% 25px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+}

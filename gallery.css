@@ -1,0 +1,747 @@
+/* =====================================
+   GALLERY PAGE
+===================================== */
+
+:root {
+    --gallery-ocean: #073B4C;
+    --gallery-midnight: #10232F;
+    --gallery-teal: #087E8B;
+    --gallery-aqua: #55B8C2;
+    --gallery-seafoam: #B8DCD5;
+    --gallery-white: #F3F8F6;
+    --gallery-text: #263442;
+    --gallery-muted: #71818A;
+}
+
+
+/* =====================================
+   GENERAL
+===================================== */
+
+.gallery-hero,
+.gallery-intro,
+.photo-collection,
+.gallery-feature,
+.gallery-closing,
+.gallery-footer {
+    width: 100%;
+}
+
+.gallery-photo img,
+.gallery-feature img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* =====================================
+   HERO
+===================================== */
+
+.gallery-hero {
+    height: 88vh;
+    min-height: 650px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(5, 23, 34, 0.86),
+            rgba(5, 23, 34, 0.32),
+            rgba(5, 23, 34, 0.05)
+        ),
+        url("road3.png") center/cover no-repeat;
+}
+
+.gallery-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        0deg,
+        rgba(5, 23, 34, 0.55),
+        transparent 60%
+    );
+}
+
+.gallery-hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 70px 9%;
+    max-width: 900px;
+    color: white;
+}
+
+.gallery-eyebrow {
+    color: var(--gallery-seafoam);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.gallery-hero h1 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(60px, 8vw, 105px);
+    font-weight: 500;
+    line-height: 1.08;
+    letter-spacing: -3px;
+    margin: 25px 0;
+}
+
+.gallery-hero h1 span {
+    color: var(--gallery-aqua);
+    font-style: italic;
+}
+
+.gallery-hero-content p {
+    max-width: 480px;
+    color: rgba(255, 255, 255, 0.83);
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+.gallery-explore {
+    display: inline-flex;
+    align-items: center;
+    gap: 35px;
+    padding: 16px 22px;
+    background: var(--gallery-seafoam);
+    color: var(--gallery-midnight);
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.gallery-explore:hover {
+    background: white;
+    transform: translateY(-4px);
+}
+
+.gallery-explore span {
+    font-size: 18px;
+}
+
+.gallery-hero-caption {
+    position: absolute;
+    z-index: 2;
+    bottom: 30px;
+    left: 9%;
+    right: 9%;
+    display: flex;
+    justify-content: space-between;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+
+/* =====================================
+   INTRODUCTION
+===================================== */
+
+.gallery-intro {
+    padding: 100px 9%;
+    background: var(--gallery-white);
+}
+
+.gallery-intro-number {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 55px;
+    color: var(--gallery-teal);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.gallery-intro-number div {
+    height: 1px;
+    width: 65px;
+    background: var(--gallery-aqua);
+}
+
+.gallery-intro-content {
+    display: grid;
+    grid-template-columns: 1fr 0.8fr;
+    gap: 100px;
+    align-items: center;
+}
+
+.gallery-intro h2 {
+    font-family: "Playfair Display", serif;
+    color: var(--gallery-midnight);
+    font-size: clamp(45px, 6vw, 72px);
+    font-weight: 500;
+    line-height: 1.15;
+}
+
+.gallery-intro h2 span {
+    color: var(--gallery-teal);
+    font-style: italic;
+}
+
+.gallery-intro-content p {
+    color: var(--gallery-muted);
+    font-size: 15px;
+    line-height: 2;
+}
+
+
+/* =====================================
+   PHOTO COLLECTION
+===================================== */
+
+.photo-collection {
+    padding: 110px 9%;
+    background: white;
+}
+
+.collection-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 40px;
+    margin-bottom: 90px;
+}
+
+.gallery-section-label {
+    color: var(--gallery-teal);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.collection-heading h2 {
+    font-family: "Playfair Display", serif;
+    color: var(--gallery-midnight);
+    font-size: clamp(40px, 5vw, 62px);
+    font-weight: 500;
+    margin-top: 18px;
+}
+
+.collection-heading h2 i {
+    color: var(--gallery-teal);
+}
+
+.collection-heading > p {
+    max-width: 280px;
+    color: var(--gallery-muted);
+    font-size: 13px;
+    line-height: 1.8;
+    padding-bottom: 8px;
+}
+
+
+/* =====================================
+   CATEGORY HEADINGS
+===================================== */
+
+.gallery-category {
+    margin-bottom: 100px;
+}
+
+.category-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 25px;
+    border-bottom: 1px solid #dce8e5;
+    padding-bottom: 22px;
+    margin-bottom: 28px;
+}
+
+.category-heading > div > span {
+    color: var(--gallery-teal);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.category-heading h3 {
+    color: var(--gallery-midnight);
+    font-family: "Playfair Display", serif;
+    font-size: 30px;
+    font-weight: 500;
+    margin-top: 12px;
+}
+
+.category-heading > p {
+    color: var(--gallery-muted);
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    font-weight: 700;
+}
+
+
+/* =====================================
+   GALLERY PHOTOS
+===================================== */
+
+.gallery-photo {
+    position: relative;
+    overflow: hidden;
+    background: var(--gallery-midnight);
+    min-width: 0;
+}
+
+.gallery-photo img {
+    position: absolute;
+    inset: 0;
+    transition: transform 0.65s ease;
+}
+
+.gallery-photo:hover img {
+    transform: scale(1.08);
+}
+
+.gallery-photo::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        0deg,
+        rgba(5, 24, 35, 0.82),
+        transparent 55%
+    );
+    pointer-events: none;
+}
+
+.gallery-photo figcaption {
+    position: absolute;
+    z-index: 2;
+    bottom: 22px;
+    left: 22px;
+    right: 22px;
+    color: white;
+}
+
+.gallery-photo figcaption span {
+    display: block;
+    color: var(--gallery-seafoam);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 7px;
+}
+
+.gallery-photo figcaption h4 {
+    font-family: "Playfair Display", serif;
+    font-size: 23px;
+    font-weight: 500;
+}
+
+
+/* =====================================
+   LAKE GALLERY
+===================================== */
+
+.lake-gallery {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    grid-template-rows: 270px 270px;
+    gap: 15px;
+}
+
+.lake-photo-large {
+    grid-row: span 2;
+}
+
+
+/* =====================================
+   ATTRACTION GALLERY
+===================================== */
+
+.attraction-gallery {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 1fr;
+    grid-template-rows: 250px 250px;
+    gap: 15px;
+}
+
+.attraction-photo-large {
+    grid-row: span 2;
+}
+
+
+/* =====================================
+   CULTURE GALLERY
+===================================== */
+
+.culture-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr 1fr;
+    grid-template-rows: 250px 250px;
+    gap: 15px;
+}
+
+.culture-photo-large {
+    grid-column: 2;
+    grid-row: span 2;
+}
+
+
+/* =====================================
+   FOOD GALLERY
+===================================== */
+
+.food-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 300px;
+    gap: 15px;
+}
+
+
+/* =====================================
+   FULL-WIDTH FEATURE
+===================================== */
+
+.gallery-feature {
+    height: 620px;
+    position: relative;
+    overflow: hidden;
+}
+
+.gallery-feature img {
+    position: absolute;
+    inset: 0;
+}
+
+.gallery-feature-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(5, 24, 35, 0.85),
+        rgba(5, 24, 35, 0.25)
+    );
+}
+
+.gallery-feature-content {
+    position: absolute;
+    z-index: 2;
+    top: 50%;
+    left: 9%;
+    transform: translateY(-50%);
+    color: white;
+}
+
+.gallery-feature-content > span {
+    color: var(--gallery-seafoam);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.gallery-feature-content h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(48px, 6vw, 75px);
+    line-height: 1.15;
+    font-weight: 500;
+    margin: 25px 0;
+}
+
+.gallery-feature-content p {
+    color: #d5e2e4;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* =====================================
+   CLOSING
+===================================== */
+
+.gallery-closing {
+    padding: 110px 20px;
+    text-align: center;
+    background: var(--gallery-white);
+}
+
+.gallery-closing > span {
+    color: var(--gallery-teal);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.gallery-closing h2 {
+    font-family: "Playfair Display", serif;
+    color: var(--gallery-midnight);
+    font-size: clamp(42px, 6vw, 70px);
+    font-weight: 500;
+    line-height: 1.2;
+    margin: 25px 0;
+}
+
+.gallery-closing h2 i {
+    color: var(--gallery-teal);
+}
+
+.gallery-closing p {
+    color: var(--gallery-muted);
+    font-size: 14px;
+    margin-bottom: 30px;
+    line-height: 1.8;
+}
+
+.gallery-closing a {
+    display: inline-flex;
+    align-items: center;
+    gap: 30px;
+    padding: 16px 24px;
+    background: var(--gallery-ocean);
+    color: white;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.gallery-closing a:hover {
+    background: var(--gallery-teal);
+    transform: translateY(-4px);
+}
+
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.gallery-footer {
+    background: #091b26;
+    color: white;
+    padding: 75px 9% 25px;
+}
+
+
+.gallery-footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.13);
+    padding-top: 25px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    color: #81949b;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 1000px) {
+
+    .gallery-intro-content {
+        gap: 45px;
+    }
+
+    .lake-gallery,
+    .attraction-gallery,
+    .culture-gallery {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 300px 250px 250px;
+    }
+
+    .lake-photo-large,
+    .attraction-photo-large {
+        grid-column: span 2;
+        grid-row: span 1;
+    }
+
+    .culture-photo-large {
+        grid-column: span 2;
+        grid-row: span 1;
+    }
+
+    .food-gallery {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 260px 260px;
+    }
+
+ 
+}
+
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 768px) {
+
+    .gallery-hero {
+        height: 75vh;
+        min-height: 580px;
+    }
+
+    .gallery-hero-content {
+        padding: 60px 7%;
+    }
+
+    .gallery-hero h1 {
+        font-size: 65px;
+    }
+
+    .gallery-hero-caption {
+        left: 7%;
+        right: 7%;
+        font-size: 8px;
+    }
+
+    .gallery-intro,
+    .photo-collection {
+        padding: 75px 7%;
+    }
+
+    .gallery-intro-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .collection-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        margin-bottom: 60px;
+    }
+
+    .category-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .category-heading h3 {
+        font-size: 27px;
+    }
+
+    .lake-gallery,
+    .attraction-gallery,
+    .culture-gallery {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 250px 220px 220px;
+    }
+
+    .food-gallery {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 240px 240px;
+    }
+
+    .gallery-feature {
+        height: 500px;
+    }
+
+    .gallery-feature-content {
+        left: 7%;
+        right: 7%;
+    }
+
+    .gallery-footer {
+        padding: 60px 7% 25px;
+    }
+}
+
+
+/* =====================================
+   SMALL MOBILE
+===================================== */
+
+@media (max-width: 500px) {
+
+    .gallery-hero {
+        min-height: 540px;
+        background-position: 60% center;
+    }
+
+    .gallery-hero h1 {
+        font-size: 48px;
+        letter-spacing: -2px;
+    }
+
+    .gallery-hero-content p {
+        font-size: 13px;
+    }
+
+    .gallery-hero-caption {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .gallery-intro h2 {
+        font-size: 45px;
+    }
+
+    .collection-heading h2 {
+        font-size: 42px;
+    }
+
+    .lake-gallery,
+    .attraction-gallery,
+    .culture-gallery,
+    .food-gallery {
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(5, 270px);
+    }
+
+    .lake-photo-large,
+    .attraction-photo-large,
+    .culture-photo-large {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    .food-gallery {
+        grid-template-rows: repeat(3, 270px);
+    }
+
+    .gallery-category {
+        margin-bottom: 75px;
+    }
+
+    .gallery-photo figcaption h4 {
+        font-size: 21px;
+    }
+
+    .gallery-feature {
+        height: 440px;
+    }
+
+    .gallery-feature-content h2 {
+        font-size: 45px;
+    }
+
+    .gallery-closing {
+        padding: 80px 20px;
+    }
+
+    .gallery-closing h2 {
+        font-size: 40px;
+    }
+
+   
+
+    .gallery-footer-bottom {
+        flex-direction: column;
+        font-size: 9px;
+    }
+}
+
+
+@media (max-width: 350px) {
+
+    .gallery-hero h1 {
+        font-size: 40px;
+    }
+
+    .gallery-footer-main {
+        grid-template-columns: 1fr;
+    }
+
+}

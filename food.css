@@ -1,0 +1,908 @@
+
+
+:root {
+    --food-ocean: #073B4C;
+    --food-midnight: #10232F;
+    --food-teal: #087E8B;
+    --food-aqua: #55B8C2;
+    --food-seafoam: #B8DCD5;
+    --food-white: #F3F8F6;
+    --food-dark: #263442;
+    --food-muted: #71818A;
+}
+
+
+/* =====================================
+   GENERAL
+===================================== */
+
+.food-hero,
+.food-intro,
+.local-food,
+.coffee-section,
+.lifestyle-section,
+.hospitality-section,
+.food-closing,
+.food-footer {
+    width: 100%;
+}
+
+.food-hero img,
+.food-intro img,
+.local-food img,
+.coffee-section img,
+.lifestyle-section img,
+.hospitality-section img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.food-eyebrow,
+.section-eyebrow {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+
+/* =====================================
+   HERO
+===================================== */
+
+.food-hero {
+    min-height: 690px;
+    height: 88vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(5, 24, 34, 0.88),
+            rgba(5, 24, 34, 0.38),
+            rgba(5, 24, 34, 0.12)
+        ),
+        url("food1.png") center/cover no-repeat;
+}
+
+.food-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        0deg,
+        rgba(7, 28, 38, 0.55),
+        transparent 55%
+    );
+}
+
+.food-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 780px;
+    padding: 80px 9%;
+    color: white;
+}
+
+.food-eyebrow {
+    color: var(--food-seafoam);
+    margin-bottom: 25px;
+}
+
+.food-hero h1 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(65px, 8vw, 108px);
+    line-height: 1.04;
+    font-weight: 500;
+    letter-spacing: -3px;
+    margin-bottom: 25px;
+}
+
+.food-hero h1 span {
+    color: var(--food-aqua);
+    font-style: italic;
+}
+
+.food-hero-content p {
+    max-width: 470px;
+    color: rgba(255, 255, 255, 0.83);
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+.food-hero-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 35px;
+    padding: 16px 23px;
+    background: var(--food-seafoam);
+    color: var(--food-midnight);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.food-hero-button:hover {
+    background: white;
+    transform: translateY(-4px);
+}
+
+.food-hero-button span {
+    font-size: 19px;
+}
+
+.food-hero-bottom {
+    position: absolute;
+    z-index: 2;
+    bottom: 30px;
+    left: 9%;
+    right: 9%;
+    display: flex;
+    justify-content: space-between;
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+
+/* =====================================
+   INTRODUCTION
+===================================== */
+
+.food-intro {
+    padding: 110px 9%;
+    background: var(--food-white);
+}
+
+.food-intro-label {
+    border-bottom: 1px solid #d9e4e0;
+    padding-bottom: 20px;
+    margin-bottom: 55px;
+}
+
+.food-intro-label span {
+    color: var(--food-teal);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.food-intro-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 90px;
+    align-items: start;
+}
+
+.food-intro h2,
+.section-heading h2,
+.coffee-content h2,
+.hospitality-content h2 {
+    font-family: "Playfair Display", serif;
+    color: var(--food-midnight);
+    font-size: clamp(40px, 5vw, 65px);
+    font-weight: 500;
+    line-height: 1.15;
+}
+
+.food-intro h2 span,
+.section-heading h2 span,
+.coffee-content h2 span,
+.hospitality-content h2 span {
+    color: var(--food-teal);
+    font-style: italic;
+}
+
+.food-intro-text p {
+    font-size: 15px;
+    color: var(--food-muted);
+    line-height: 2;
+    margin-bottom: 18px;
+}
+
+.food-intro-image {
+    position: relative;
+    height: 440px;
+    margin-top: 65px;
+}
+
+.food-intro-image img {
+    object-position: center 55%;
+}
+
+.food-intro-image span {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    background: var(--food-ocean);
+    color: white;
+    padding: 17px 25px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+
+/* =====================================
+   LOCAL FOOD
+===================================== */
+
+.local-food {
+    padding: 110px 9%;
+    background: #ffffff;
+}
+
+.section-heading {
+    max-width: 700px;
+    margin-bottom: 65px;
+}
+
+.section-heading .section-eyebrow {
+    color: var(--food-teal);
+    margin-bottom: 20px;
+}
+
+.section-heading h2 {
+    margin-bottom: 20px;
+}
+
+.section-heading p {
+    color: var(--food-muted);
+    font-size: 15px;
+    line-height: 1.9;
+    max-width: 530px;
+}
+
+.food-feature {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    min-height: 440px;
+    background: var(--food-midnight);
+    margin-bottom: 35px;
+}
+
+.food-feature-image {
+    position: relative;
+    min-height: 440px;
+    overflow: hidden;
+}
+
+.food-feature-image img {
+    transition: transform 0.6s;
+}
+
+.food-feature:hover img {
+    transform: scale(1.04);
+}
+
+.image-number {
+    position: absolute;
+    top: 25px;
+    left: 25px;
+    color: white;
+    font-family: "Playfair Display", serif;
+    font-size: 45px;
+}
+
+.food-feature-content {
+    padding: 65px 45px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+}
+
+.food-category {
+    color: var(--food-aqua);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.food-feature-content h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 48px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.food-feature-content p {
+    color: #c4d2d5;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.food-detail {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 35px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.food-detail span:first-child {
+    color: var(--food-aqua);
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.food-detail span:last-child {
+    color: white;
+    font-size: 13px;
+}
+
+.food-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.food-card {
+    background: var(--food-white);
+    overflow: hidden;
+    transition: transform 0.35s, box-shadow 0.35s;
+}
+
+.food-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 18px 35px rgba(7, 59, 76, 0.12);
+}
+
+.food-card-large {
+    grid-column: span 2;
+}
+
+.food-card-image {
+    height: 240px;
+    overflow: hidden;
+}
+
+.food-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.food-card:hover img {
+    transform: scale(1.06);
+}
+
+.food-card-content {
+    padding: 25px;
+}
+
+.food-card-content span {
+    color: var(--food-teal);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.food-card-content h3 {
+    color: var(--food-midnight);
+    font-family: "Playfair Display", serif;
+    font-size: 28px;
+    font-weight: 500;
+    margin: 12px 0;
+}
+
+.food-card-content p {
+    color: var(--food-muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* =====================================
+   COFFEE CULTURE
+===================================== */
+
+.coffee-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #eaf3f0;
+    min-height: 620px;
+}
+
+.coffee-image {
+    min-height: 620px;
+    overflow: hidden;
+}
+
+.coffee-image img {
+    transition: transform 0.6s;
+}
+
+.coffee-image:hover img {
+    transform: scale(1.04);
+}
+
+.coffee-content {
+    padding: 90px 12%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.coffee-content .section-eyebrow {
+    color: var(--food-teal);
+    margin-bottom: 25px;
+}
+
+.coffee-content h2 {
+    margin-bottom: 25px;
+}
+
+.coffee-content p {
+    color: #667a7e;
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 17px;
+}
+
+.coffee-quote {
+    border-left: 3px solid var(--food-teal);
+    padding: 15px 20px;
+    margin-top: 20px;
+    color: var(--food-ocean);
+    font-family: "Playfair Display", serif;
+    font-size: 19px;
+    font-style: italic;
+}
+
+
+/* =====================================
+   LIFESTYLE
+===================================== */
+
+.lifestyle-section {
+    padding: 115px 9%;
+    background: var(--food-white);
+}
+
+.lifestyle-heading {
+    text-align: center;
+    margin: 0 auto 65px;
+}
+
+.lifestyle-heading p {
+    margin: 0 auto;
+}
+
+.lifestyle-grid {
+    display: grid;
+    grid-template-columns: 1.25fr 1fr 1fr;
+    grid-template-rows: 290px 290px;
+    gap: 18px;
+}
+
+.lifestyle-item {
+    position: relative;
+    overflow: hidden;
+    background: var(--food-midnight);
+}
+
+.lifestyle-item-tall {
+    grid-row: span 2;
+}
+
+.lifestyle-item img {
+    position: absolute;
+    inset: 0;
+    transition: transform 0.7s;
+}
+
+.lifestyle-item:hover img {
+    transform: scale(1.08);
+}
+
+.lifestyle-overlay {
+    position: absolute;
+    inset: 0;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    color: white;
+    background: linear-gradient(
+        0deg,
+        rgba(5, 25, 35, 0.92),
+        rgba(5, 25, 35, 0.05) 75%
+    );
+}
+
+.lifestyle-overlay span {
+    color: var(--food-seafoam);
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.lifestyle-overlay h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.lifestyle-overlay p {
+    color: rgba(255, 255, 255, 0.78);
+    font-size: 12px;
+    line-height: 1.7;
+    max-width: 320px;
+}
+
+
+/* =====================================
+   HOSPITALITY
+===================================== */
+
+.hospitality-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: var(--food-ocean);
+    color: white;
+}
+
+.hospitality-content {
+    padding: 100px 12%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hospitality-content .section-eyebrow {
+    color: var(--food-aqua);
+    margin-bottom: 25px;
+}
+
+.hospitality-content h2 {
+    color: white;
+    margin-bottom: 25px;
+}
+
+.hospitality-content h2 span {
+    color: var(--food-aqua);
+}
+
+.hospitality-content p {
+    color: #c7d9dc;
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 17px;
+}
+
+.hospitality-image {
+    min-height: 570px;
+    overflow: hidden;
+}
+
+.hospitality-image img {
+    transition: transform 0.6s;
+}
+
+.hospitality-image:hover img {
+    transform: scale(1.04);
+}
+
+
+/* =====================================
+   CLOSING SECTION
+===================================== */
+
+.food-closing {
+    min-height: 570px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+
+    background:
+        url("food.png") center/cover no-repeat;
+}
+
+.closing-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(5, 27, 37, 0.78);
+}
+
+.food-closing-content {
+    position: relative;
+    z-index: 2;
+    max-width: 750px;
+    padding: 70px 25px;
+    color: white;
+}
+
+.food-closing-content > span {
+    color: var(--food-seafoam);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.food-closing h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(40px, 6vw, 68px);
+    line-height: 1.2;
+    font-weight: 500;
+    margin: 28px 0;
+}
+
+.food-closing h2 i {
+    color: var(--food-aqua);
+}
+
+.food-closing p {
+    color: #d2e0e2;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.food-closing a {
+    display: inline-flex;
+    align-items: center;
+    gap: 30px;
+    padding: 16px 25px;
+    background: var(--food-seafoam);
+    color: var(--food-midnight);
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.food-closing a:hover {
+    background: white;
+    transform: translateY(-4px);
+}
+
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.food-footer {
+    background: #091b26;
+    color: white;
+    padding: 75px 9% 25px;
+}
+
+
+
+.food-footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.13);
+    padding-top: 25px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    color: #81949b;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1000px) {
+
+    .food-intro-content {
+        gap: 40px;
+    }
+
+    .food-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .food-card-large {
+        grid-column: span 2;
+    }
+
+    .lifestyle-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 350px 260px 260px;
+    }
+
+    .lifestyle-item-tall {
+        grid-row: span 2;
+    }
+
+    .food-footer-main {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 768px) {
+
+    .food-hero {
+        min-height: 600px;
+        height: 80vh;
+    }
+
+    .food-hero-content {
+        padding: 60px 7%;
+    }
+
+    .food-hero h1 {
+        font-size: 68px;
+    }
+
+    .food-hero-bottom {
+        left: 7%;
+        right: 7%;
+        font-size: 8px;
+    }
+
+    .food-intro,
+    .local-food,
+    .lifestyle-section {
+        padding: 80px 7%;
+    }
+
+    .food-intro-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .food-intro-image {
+        height: 330px;
+        margin-top: 40px;
+    }
+
+    .food-feature {
+        grid-template-columns: 1fr;
+    }
+
+    .food-feature-image {
+        min-height: 320px;
+    }
+
+    .food-feature-content {
+        padding: 45px 30px;
+    }
+
+    .coffee-section,
+    .hospitality-section {
+        grid-template-columns: 1fr;
+    }
+
+    .coffee-image {
+        min-height: 400px;
+    }
+
+    .coffee-content,
+    .hospitality-content {
+        padding: 70px 8%;
+    }
+
+    .hospitality-image {
+        min-height: 400px;
+    }
+
+    .lifestyle-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 350px 260px 260px;
+    }
+
+    .lifestyle-item-tall {
+        grid-row: span 1;
+    }
+
+    .food-footer {
+        padding: 60px 7% 25px;
+    }
+}
+
+
+@media (max-width: 550px) {
+
+    .food-hero {
+        min-height: 550px;
+        height: 75vh;
+        background-position: 60% center;
+    }
+
+    .food-hero h1 {
+        font-size: 55px;
+        letter-spacing: -2px;
+    }
+
+    .food-hero-content p {
+        font-size: 14px;
+    }
+
+    .food-hero-bottom {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .food-intro h2,
+    .section-heading h2,
+    .coffee-content h2,
+    .hospitality-content h2 {
+        font-size: 43px;
+    }
+
+    .food-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .food-card-large {
+        grid-column: span 1;
+    }
+
+    .food-card-image {
+        height: 230px;
+    }
+
+    .food-feature-image {
+        min-height: 260px;
+    }
+
+    .food-feature-content h3 {
+        font-size: 40px;
+    }
+
+    .coffee-image {
+        min-height: 300px;
+    }
+
+    .lifestyle-grid {
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(5, 300px);
+    }
+
+    .lifestyle-item-tall {
+        grid-row: span 1;
+    }
+
+    .food-closing {
+        min-height: 500px;
+    }
+
+    .food-closing h2 {
+        font-size: 42px;
+    }
+
+
+
+    .food-footer-bottom {
+        flex-direction: column;
+        font-size: 9px;
+    }
+}
+
+
+@media (max-width: 360px) {
+
+    .food-hero h1 {
+        font-size: 45px;
+    }
+
+
+
+    .food-intro h2,
+    .section-heading h2,
+    .coffee-content h2,
+    .hospitality-content h2 {
+        font-size: 36px;
+    }
+
+}

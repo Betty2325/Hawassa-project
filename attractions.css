@@ -1,0 +1,822 @@
+/* =====================================
+   ATTRACTIONS PAGE
+===================================== */
+
+.attraction-kicker {
+    color: #087E8B;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+
+/* HERO */
+
+.attraction-hero {
+    min-height: 700px;
+    height: 90vh;
+    max-height: 850px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background: #10232F;
+    color: white;
+}
+
+.attraction-hero-bg {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(90deg, rgba(5, 25, 36, 0.9), rgba(5, 25, 36, 0.3)),
+        linear-gradient(0deg, rgba(5, 25, 36, 0.6), transparent 70%),
+        url("st gebriel.png") center / cover no-repeat;
+}
+
+.attraction-hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 80px 10%;
+    max-width: 950px;
+}
+
+.attraction-eyebrow {
+    color: #80D5D2;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.attraction-hero h1 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(55px, 7vw, 95px);
+    font-weight: 500;
+    line-height: 1.1;
+    margin: 25px 0;
+}
+
+.attraction-hero h1 em {
+    color: #80D5D2;
+    font-weight: 400;
+}
+
+.attraction-hero-content > p {
+    max-width: 520px;
+    color: #d5e2e4;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+.attraction-hero-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 25px;
+    padding: 16px 22px;
+    border: 1px solid #80D5D2;
+    color: white;
+    text-decoration: none;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.attraction-hero-btn span {
+    color: #80D5D2;
+    font-size: 20px;
+}
+
+.attraction-hero-btn:hover {
+    background: #087E8B;
+}
+
+.attraction-hero-bottom {
+    position: absolute;
+    bottom: 30px;
+    left: 10%;
+    right: 10%;
+    display: flex;
+    justify-content: space-between;
+    color: #d1e0e1;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+
+/* INTRODUCTION */
+
+.attraction-intro {
+    padding: 110px 10%;
+    background: #F3F8F6;
+}
+
+.attraction-intro-label {
+    border-bottom: 1px solid #cbdad7;
+    padding-bottom: 20px;
+    color: #087E8B;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.attraction-intro-content {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 90px;
+    padding-top: 75px;
+}
+
+.attraction-intro-content h2,
+.destinations-heading h2,
+.springs-heading h2,
+.historical-heading h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(45px, 5vw, 68px);
+    line-height: 1.2;
+    font-weight: 500;
+    color: #10232F;
+    margin-top: 22px;
+}
+
+.attraction-intro-content h2 em,
+.destinations-heading h2 em,
+.springs-heading h2 em,
+.historical-heading h2 em {
+    color: #087E8B;
+}
+
+.attraction-intro-text {
+    padding-top: 25px;
+}
+
+.attraction-intro-text p {
+    color: #627278;
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 20px;
+}
+
+
+/* DESTINATIONS */
+
+.attraction-destinations {
+    background: #F3F8F6;
+    padding: 40px 10% 120px;
+}
+
+.destinations-heading {
+    max-width: 650px;
+    margin-bottom: 75px;
+}
+
+.destinations-heading > p:last-child {
+    color: #627278;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-top: 20px;
+}
+
+.destination-feature,
+.destination-reverse {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    min-height: 470px;
+    margin-bottom: 55px;
+    background: #B8DCD5;
+}
+
+.destination-reverse {
+    grid-template-columns: 0.9fr 1.1fr;
+}
+
+.destination-reverse .destination-image {
+    order: 2;
+}
+
+.destination-reverse .destination-content {
+    order: 1;
+}
+
+.destination-image {
+    position: relative;
+    min-height: 470px;
+    overflow: hidden;
+}
+
+.destination-image img {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    object-fit: cover;
+    transition: transform 0.6s;
+}
+
+.destination-feature:hover img,
+.destination-reverse:hover img {
+    transform: scale(1.04);
+}
+
+.destination-image-number {
+    position: absolute;
+    top: 25px;
+    left: 25px;
+    color: white;
+    background: #073B4C;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Playfair Display", serif;
+    font-size: 18px;
+}
+
+.destination-content {
+    padding: 60px 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.destination-type {
+    color: #087E8B;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.destination-content h3 {
+    font-family: "Playfair Display", serif;
+    color: #10232F;
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 500;
+    margin: 20px 0;
+}
+
+.destination-content > p {
+    color: #455e62;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.destination-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 15px 0 25px;
+}
+
+.destination-tags span {
+    border: 1px solid rgba(7, 59, 76, 0.25);
+    padding: 8px 11px;
+    color: #073B4C;
+    font-size: 9px;
+}
+
+.destination-content > a {
+    display: inline-flex;
+    align-items: center;
+    gap: 20px;
+    width: fit-content;
+    text-decoration: none;
+    color: #073B4C;
+    border-bottom: 1px solid #087E8B;
+    padding-bottom: 10px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.destination-content > a:hover {
+    gap: 28px;
+}
+
+.destination-content > a span {
+    color: #087E8B;
+    font-size: 17px;
+}
+
+
+/* CULTURAL ATTRACTION */
+
+.cultural-attraction {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    background: #10232F;
+    color: white;
+}
+
+.cultural-attraction-image {
+    min-height: 580px;
+    position: relative;
+    overflow: hidden;
+}
+
+.cultural-attraction-image img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.cultural-attraction-image > span {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    padding: 20px 25px;
+    background: #073B4C;
+    color: #80D5D2;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.cultural-attraction-content {
+    padding: 85px 12%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.cultural-attraction-content h2 {
+    font-family: "Playfair Display", serif;
+    color: white;
+    font-size: clamp(43px, 5vw, 65px);
+    line-height: 1.15;
+    font-weight: 500;
+    margin: 25px 0;
+}
+
+.cultural-attraction-content > p:not(.attraction-kicker) {
+    color: #b8c9ce;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+.cultural-attraction-content > a {
+    display: inline-flex;
+    gap: 20px;
+    align-items: center;
+    width: fit-content;
+    margin-top: 15px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #80D5D2;
+    color: #80D5D2;
+    text-decoration: none;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+
+/* HOT SPRINGS */
+
+.attraction-springs {
+    background: #B8DCD5;
+    padding: 120px 10%;
+}
+
+.springs-heading {
+    max-width: 650px;
+    margin-bottom: 60px;
+}
+
+.springs-heading > p:last-child {
+    color: #4d6265;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-top: 20px;
+}
+
+.springs-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.spring-card {
+    background: #F3F8F6;
+}
+
+.spring-image {
+    height: 330px;
+    position: relative;
+    overflow: hidden;
+}
+
+.spring-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.spring-card:hover img {
+    transform: scale(1.05);
+}
+
+.spring-image > span {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: #073B4C;
+    color: white;
+    padding: 12px 16px;
+    font-family: "Playfair Display", serif;
+}
+
+.spring-content {
+    padding: 35px;
+}
+
+.spring-content > p:first-child {
+    color: #087E8B;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.spring-content h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 30px;
+    color: #10232F;
+    font-weight: 500;
+    margin: 15px 0;
+}
+
+.spring-content > p:last-child {
+    color: #627278;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+
+/* HISTORICAL LANDMARKS */
+
+.historical-attractions {
+    background: #F3F8F6;
+    padding: 120px 10%;
+}
+
+.historical-heading {
+    max-width: 650px;
+    margin-bottom: 65px;
+}
+
+.historical-heading > p:last-child {
+    color: #627278;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-top: 20px;
+}
+
+.historical-list {
+    border-top: 1px solid #cbdad7;
+}
+
+.historical-item {
+    display: grid;
+    grid-template-columns: 80px 1fr 40px;
+    align-items: center;
+    gap: 25px;
+    padding: 28px 15px;
+    border-bottom: 1px solid #cbdad7;
+    transition: 0.3s;
+}
+
+.historical-item:hover {
+    background: #e5f0ed;
+    padding-left: 25px;
+}
+
+.historical-item > span:first-child {
+    color: #087E8B;
+    font-family: "Playfair Display", serif;
+    font-size: 25px;
+}
+
+.historical-item h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 24px;
+    font-weight: 500;
+    color: #10232F;
+    margin-bottom: 8px;
+}
+
+.historical-item p {
+    color: #627278;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.historical-symbol {
+    color: #087E8B;
+    font-size: 22px;
+}
+
+
+/* EXPERIENCE BANNER */
+
+.attraction-experience {
+    min-height: 550px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+    background: #073B4C;
+    color: white;
+}
+
+.experience-bg {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(rgba(5, 25, 36, 0.8), rgba(5, 25, 36, 0.85)),
+        url("new.png") center / cover no-repeat;
+}
+
+.experience-content {
+    position: relative;
+    z-index: 1;
+    padding: 80px 20px;
+}
+
+.experience-content > span {
+    color: #80D5D2;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.experience-content h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(38px, 6vw, 68px);
+    font-weight: 500;
+    line-height: 1.3;
+    margin: 25px 0;
+}
+
+.experience-content h2 em {
+    color: #80D5D2;
+}
+
+.experience-content > p {
+    max-width: 500px;
+    margin: auto auto 30px;
+    color: #d0dfe1;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.experience-content a {
+    display: inline-flex;
+    align-items: center;
+    gap: 20px;
+    border-bottom: 1px solid #80D5D2;
+    padding-bottom: 12px;
+    color: white;
+    text-decoration: none;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.experience-content a span {
+    color: #80D5D2;
+    font-size: 18px;
+}
+
+
+/* FOOTER */
+
+.attraction-footer {
+    background: #081C27;
+    color: #F3F8F6;
+    padding: 85px 9% 25px;
+    overflow: hidden;
+}
+
+
+.attraction-footer-bottom {
+    border-top: 1px solid rgba(184, 220, 213, 0.15);
+    padding-top: 23px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.attraction-footer-bottom p,
+.attraction-footer-bottom a {
+    color: #81999F;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+.attraction-footer-bottom a {
+    color: #80D5D2;
+    text-decoration: none;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+
+    .attraction-intro-content {
+        gap: 45px;
+    }
+
+    .destination-content {
+        padding: 45px 7%;
+    }
+
+ 
+
+}
+
+
+@media (max-width: 768px) {
+
+    .attraction-hero {
+        min-height: 650px;
+        height: 80vh;
+    }
+
+    .attraction-hero-content {
+        padding: 70px 7%;
+    }
+
+    .attraction-hero h1 {
+        font-size: 63px;
+    }
+
+    .attraction-hero-bottom {
+        left: 7%;
+        right: 7%;
+        font-size: 8px;
+    }
+
+    .attraction-intro {
+        padding: 85px 7%;
+    }
+
+    .attraction-intro-content {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding-top: 50px;
+    }
+
+    .attraction-intro-text {
+        padding-top: 0;
+    }
+
+    .attraction-destinations {
+        padding: 35px 7% 85px;
+    }
+
+    .destination-feature,
+    .destination-reverse {
+        grid-template-columns: 1fr;
+    }
+
+    .destination-reverse .destination-image,
+    .destination-reverse .destination-content {
+        order: initial;
+    }
+
+    .destination-image {
+        min-height: 370px;
+    }
+
+    .destination-content {
+        padding: 45px 7%;
+    }
+
+    .cultural-attraction {
+        grid-template-columns: 1fr;
+    }
+
+    .cultural-attraction-image {
+        min-height: 400px;
+    }
+
+    .cultural-attraction-content {
+        padding: 70px 7%;
+    }
+
+    .attraction-springs,
+    .historical-attractions {
+        padding: 85px 7%;
+    }
+
+    .springs-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .spring-image {
+        height: 350px;
+    }
+
+    .historical-item {
+        grid-template-columns: 45px 1fr 25px;
+        gap: 15px;
+    }
+
+    .attraction-footer {
+        padding: 65px 7% 25px;
+    }
+
+    .attraction-footer-links {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 35px;
+    }
+
+    .attraction-footer-social {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .attraction-footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .attraction-hero {
+        min-height: 580px;
+    }
+
+    .attraction-hero h1 {
+        font-size: 47px;
+    }
+
+    .attraction-hero-content > p {
+        font-size: 13px;
+    }
+
+    .attraction-hero-bottom {
+        font-size: 7px;
+        letter-spacing: 1px;
+    }
+
+    .attraction-intro-content h2,
+    .destinations-heading h2,
+    .springs-heading h2,
+    .historical-heading h2 {
+        font-size: 43px;
+    }
+
+    .destination-image {
+        min-height: 290px;
+    }
+
+    .destination-content h3 {
+        font-size: 35px;
+    }
+
+    .cultural-attraction-image {
+        min-height: 300px;
+    }
+
+    .cultural-attraction-content h2 {
+        font-size: 45px;
+    }
+
+    .spring-image {
+        height: 270px;
+    }
+
+    .spring-content {
+        padding: 25px;
+    }
+
+    .historical-item {
+        padding: 22px 5px;
+    }
+
+    .historical-item h3 {
+        font-size: 20px;
+    }
+
+    .historical-item p {
+        font-size: 12px;
+    }
+
+    .experience-content h2 {
+        font-size: 38px;
+    }
+
+
+
+}
