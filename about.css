@@ -1,6 +1,4 @@
-/* =========================================
-   ABOUT PAGE - GENERAL
-========================================= */
+
 
 body {
     overflow-x: hidden;
@@ -17,9 +15,6 @@ body {
 }
 
 
-/* =========================================
-   ABOUT HERO
-========================================= */
 
 .about-hero {
     min-height: 88vh;
@@ -115,9 +110,6 @@ body {
 }
 
 
-/* =========================================
-   INTRODUCTION
-========================================= */
 
 .about-introduction {
     padding: 120px 8%;
@@ -212,9 +204,6 @@ body {
 }
 
 
-/* =========================================
-   CITY OVERVIEW
-========================================= */
 
 .city-overview {
     padding: 110px 8%;
@@ -304,9 +293,6 @@ body {
 }
 
 
-/* =========================================
-   LOCATION AND GEOGRAPHY
-========================================= */
 
 .about-location {
     padding: 120px 8%;
@@ -356,9 +342,6 @@ body {
 }
 
 
-/* =========================================
-   PEOPLE AND CULTURE
-========================================= */
 
 .people-section {
     min-height: 600px;
@@ -416,9 +399,6 @@ body {
 }
 
 
-/* =========================================
-   CITY EXPERIENCE
-========================================= */
 
 .city-experience {
     padding: 120px 8%;
@@ -547,9 +527,7 @@ body {
 }
 
 
-/* =========================================
-   RESPONSIVE DESIGN - MOBILE
-========================================= */
+
 
 @media (max-width: 768px) {
 
@@ -645,10 +623,6 @@ body {
 }
 
 
-/* =========================================
-   RESPONSIVE DESIGN - SMALL MOBILE
-========================================= */
-
 @media (max-width: 480px) {
 
     .about-hero {
@@ -718,9 +692,6 @@ body {
     }
 
 }
-/* =========================================
-   FOOTER
-========================================= */
 
 .footer {
     background: #10232F;
@@ -811,7 +782,6 @@ body {
 }
 
 
-/* SOCIAL */
 
 .footer-social {
     display: flex;
@@ -854,7 +824,6 @@ body {
 }
 
 
-/* WATERMARK */
 
 .footer-watermark {
     font-family: "Playfair Display", serif;
@@ -870,7 +839,6 @@ body {
 }
 
 
-/* COPYRIGHT */
 
 .footer-bottom {
     display: flex;
@@ -898,12 +866,6 @@ body {
 }
 
 
-/* TABLET */
-
-
-
-
-/* MOBILE */
 
 @media (max-width: 600px) {
 
